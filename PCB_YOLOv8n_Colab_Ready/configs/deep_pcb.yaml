@@ -1,0 +1,8 @@
+# Contoh kelas DeepPCB. File final data.yaml dibuat oleh prepare_deeppcb.py.
+names:
+  0: open
+  1: short
+  2: mousebite
+  3: spur
+  4: copper
+  5: pin-hole
